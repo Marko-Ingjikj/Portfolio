@@ -2,6 +2,7 @@
 import type { Metadata } from "next";
 import { Inter, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
+import { Navbar } from "@/app/components/layouts/Navbar";
 
 const sansFont = Inter({
   subsets: ["latin"],
@@ -28,7 +29,8 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en" className={`${sansFont.variable} ${monoFont.variable}`}>
-      <body className="bg-portfolio-bg text-portfolio-ink-primary font-sans antialiased min-h-screen">
+      <body className="bg-color-bg text-color-ink-primary font-sans antialiased min-h-screen relative">
+        <Navbar />
         {children}
       </body>
     </html>
