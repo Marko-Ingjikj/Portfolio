@@ -10,7 +10,6 @@ import {
 } from "react-icons/si";
 
 import { FaUniversalAccess } from "react-icons/fa";
-import { AnimatedLink } from "@/app/components/ui/AnimatedLink";
 import Link from "next/link";
 
 export interface Technology {
@@ -37,27 +36,39 @@ const technologies: Technology[] = [
 
 export function Experience() {
   return (
-    <section id="experience" className="py-12">
-      <h2 className="text-2xl font-semibold mb-6">Work Experience</h2>
+    <section id="experience" className="py-8 sm:py-12">
+      <h2 className="text-xl sm:text-2xl font-semibold mb-4 sm:mb-6">
+        Work Experience
+      </h2>
 
-      <div className="rounded-xl border border-color-border bg-color-surface p-6">
-        <div className="flex flex-col gap-1">
-          <h3 className="text-lg font-semibold">Frontend Developer</h3>
-          <Link href="https://www.modeliks.com/" target="_blank">
-            <span className="text-color-link">Modeliks.com</span>
+      <div className="rounded-xl border border-color-border bg-color-surface p-4 sm:p-6">
+        <div className="flex flex-col gap-1.5">
+          <h3 className="text-base sm:text-lg font-semibold text-color-ink-primary">
+            Frontend Developer
+          </h3>
+          <Link
+            href="https://www.modeliks.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex self-start">
+            <span className="text-color-link font-medium hover:underline text-sm sm:text-base">
+              Modeliks.com
+            </span>
           </Link>
 
-          <p className="text-sm text-color-ink-secondary mt-1">
-            Skopje, Macedonia · Remote
-            <span className="mx-2">|</span>
-            Oct 2023 - Oct 2026
-          </p>
+          <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs sm:text-sm text-color-ink-secondary mt-1">
+            <span>Skopje, Macedonia · Remote</span>
+            <span className="hidden xs:inline text-color-border">|</span>
+            <span>Oct 2023 - Oct 2026</span>
+          </div>
         </div>
 
         <div className="mt-5">
-          <h4 className="text-sm font-semibold mb-2">Key Highlights</h4>
+          <h4 className="text-xs sm:text-sm font-semibold mb-2 text-color-ink-primary">
+            Key Highlights
+          </h4>
 
-          <ul className="list-disc pl-5 space-y-1 text-sm text-color-ink-secondary">
+          <ul className="list-disc pl-4 sm:pl-5 space-y-1.5 text-xs sm:text-sm text-color-ink-secondary leading-relaxed">
             {highlights.map((highlight) => (
               <li key={highlight}>{highlight}</li>
             ))}
@@ -65,9 +76,11 @@ export function Experience() {
         </div>
 
         <div className="mt-5">
-          <h4 className="text-sm font-semibold mb-3">Tech Stack</h4>
+          <h4 className="text-xs sm:text-sm font-semibold mb-3 text-color-ink-primary">
+            Tech Stack
+          </h4>
 
-          <div className="flex flex-wrap gap-2">
+          <div className="flex flex-wrap gap-1.5 sm:gap-2">
             {technologies.map(({ name, icon, color }) => (
               <TechBadge key={name} name={name} icon={icon} color={color} />
             ))}

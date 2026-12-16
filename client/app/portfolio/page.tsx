@@ -19,11 +19,13 @@ const technologies: Technology[] = [
 
 export default function Portfolio() {
   return (
-    <section className="py-10 md:py-12 space-y-8">
+    <section className="py-8 sm:py-12 space-y-6 sm:space-y-8">
       <div>
-        <h1 className="text-3xl font-bold">My Work</h1>
+        <h1 className="text-2xl sm:text-3xl font-bold text-color-ink-primary tracking-tight">
+          My Work
+        </h1>
 
-        <p className="mt-3 text-color-ink-secondary max-w-2xl">
+        <p className="mt-2.5 sm:mt-3 text-sm sm:text-base text-color-ink-secondary max-w-2xl leading-relaxed">
           A selection of products and interfaces I've contributed to throughout
           my professional experience.
         </p>
