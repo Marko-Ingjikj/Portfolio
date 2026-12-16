@@ -13,7 +13,7 @@ import { FaUniversalAccess } from "react-icons/fa";
 import { AnimatedLink } from "@/app/components/ui/AnimatedLink";
 import Link from "next/link";
 
-interface Technology {
+export interface Technology {
   name: string;
   icon: IconType;
   color?: string;

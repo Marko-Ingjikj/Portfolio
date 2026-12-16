@@ -1,8 +1,52 @@
+import { Technology } from "@/app/components/sections/Experience";
+import { ProjectCard } from "@/app/components/ui/ProjectCard";
+
+import {
+  SiTypescript,
+  SiReact,
+  SiNextdotjs,
+  SiTailwindcss,
+  SiFigma,
+} from "react-icons/si";
+
+const technologies: Technology[] = [
+  { name: "TypeScript", icon: SiTypescript, color: "#3178C6" },
+  { name: "React", icon: SiReact, color: "#61DAFB" },
+  { name: "Next.js", icon: SiNextdotjs, color: "#000000" },
+  { name: "Tailwind CSS", icon: SiTailwindcss, color: "#06B6D4" },
+  { name: "Figma", icon: SiFigma, color: "#F24E1E" },
+];
+
 export default function Portfolio() {
   return (
-    <section>
-      <h1 className="text-4xl font-bold">My Portfolio</h1>
-      <p>Here are some of my projects.</p>
+    <section className="py-10 md:py-12 space-y-8">
+      <div>
+        <h1 className="text-3xl font-bold">My Work</h1>
+
+        <p className="mt-3 text-color-ink-secondary max-w-2xl">
+          A selection of products and interfaces I've contributed to throughout
+          my professional experience.
+        </p>
+      </div>
+
+      <ProjectCard
+        title="Modeliks"
+        description="A business planning and financial forecasting platform. I worked as a Frontend Developer, contributing to its frontend development, UI architecture, and performance."
+        images={[
+          "/images/projects/sc1.jpg",
+          "/images/projects/sc2.jpg",
+          "/images/projects/sc3.webp",
+          "/images/projects/sc4.jpg",
+        ]}
+        technologies={technologies}
+        contributions={[
+          "Modernized legacy JavaScript class components into functional TypeScript components.",
+          "Implemented responsive, pixel-perfect interfaces from Figma designs.",
+          "Optimized website performance using Lighthouse and Core Web Vitals.",
+          "Built reusable and maintainable UI components.",
+          "Ensured cross-browser compatibility.",
+        ]}
+      />
     </section>
   );
 }

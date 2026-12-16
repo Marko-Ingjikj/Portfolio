@@ -16,7 +16,13 @@ export function ContactForm() {
     const formData = new FormData(form);
 
     try {
-      const response = await fetch(env.CONTACT_FORMSPREE_LINK, {
+      const formspreeUrl = process.env.NEXT_PUBLIC_CONTACT_FORMSPREE_LINK;
+
+      if (!formspreeUrl) {
+        throw new Error("Missing Formspree environment variable");
+      }
+
+      const response = await fetch(formspreeUrl, {
         method: "POST",
         body: formData,
         headers: {
