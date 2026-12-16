@@ -12,6 +12,7 @@ module.exports = {
           bg: "#F6F5F2",
           surface: "#FFFFFF",
           border: "#E4E2DD",
+          link: "#5b9bff",
           ink: {
             primary: "#18181B",
             muted: "#52525B",

@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { ButtonHTMLAttributes } from "react";
+import { twMerge } from "tailwind-merge";
 
 interface AnimatedLinkProps extends ButtonHTMLAttributes<HTMLButtonElement> {
   href: string;
@@ -7,11 +8,16 @@ interface AnimatedLinkProps extends ButtonHTMLAttributes<HTMLButtonElement> {
 }
 
 export function AnimatedLink(props: AnimatedLinkProps) {
-  const { href, children, openInNewTab = false } = props;
+  const { href, children, openInNewTab = false, className } = props;
+
+  const style = twMerge(
+    "relative group overflow-hidden hover:text-color-accent-hover",
+    className,
+  );
 
   return (
     <Link
-      className="relative group overflow-hidden hover:text-color-accent-hover"
+      className={style}
       href={href}
       target={openInNewTab ? "_blank" : undefined}>
       {children}

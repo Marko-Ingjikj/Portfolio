@@ -1,3 +1,4 @@
+import { NavLink } from "@/app/components/ui/NavLink";
 import Link from "next/link";
 
 export function Navbar() {
@@ -18,9 +19,11 @@ export function Navbar() {
 
         <div className="flex items-center gap-4.5">
           <div className="flex items-center gap-3">
-            <Link href={"/experience"}>Experience</Link>
-            <Link href={"/portfolio"}>Portfolio</Link>
-            <Link href={"/Contact"}>Contact</Link>
+            <nav className="flex items-center gap-3">
+              <NavLink href="/">About</NavLink>
+              <NavLink href="/portfolio">Portfolio</NavLink>
+              <NavLink href="/contact">Contact</NavLink>
+            </nav>
           </div>
           <div className="bg-color-accent-default px-2.5 py-0.5 rounded-2xl">
             <span className="text-white text-14 font-bold">

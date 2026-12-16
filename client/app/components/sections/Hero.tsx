@@ -2,7 +2,7 @@ import { Button } from "@/app/components/ui/Button";
 
 export function Hero() {
   return (
-    <section id="home" className="min-h-[70vh] flex flex-col">
+    <section id="home" className="flex flex-col">
       <h1 className="text-5xl md:text-7xl font-bold tracking-tight">
         Marko Ingjikj
         <br />
